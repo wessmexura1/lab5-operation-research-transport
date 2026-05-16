@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>ЛР №5</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <main class="page">
+            <section class="card hero">
+                <div>
+                    <div class="tag">Лабораторна робота №5</div>
+                    <h1>Розв’язання транспортної задачі методом потенціалів</h1>
+                </div>
+                <button id="loadExampleBtn" class="primary">Завантажити приклад з лекції</button>
+            </section>
+
+            <section class="card">
+                <h2>1. Параметри задачі</h2>
+                <div class="grid three">
+                    <label>
+                        Кількість постачальників
+                        <input id="rowsInput" type="number" min="1" value="3" />
+                    </label>
+                    <label>
+                        Кількість споживачів
+                        <input id="colsInput" type="number" min="1" value="2" />
+                    </label>
+                    <label>
+                        Початковий план
+                        <select id="methodSelect">
+                            <option value="nw">Північно-західний кут</option>
+                            <option value="min">Мінімальна вартість</option>
+                            <option value="vogel">Метод Фогеля</option>
+                        </select>
+                    </label>
+                </div>
+                <div class="actions">
+                    <button id="buildBtn" class="secondary">Створити таблицю</button>
+                    <button id="solveBtn" class="primary">Розв’язати</button>
+                    <button id="clearBtn" class="secondary">Очистити результат</button>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>2. Вхідні дані</h2>
+                <div id="inputArea"></div>
+            </section>
+
+            <section class="card">
+                <h2>3. Результати розрахунку</h2>
+                <div id="resultArea" class="result muted">Дані ще не розраховано.</div>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
